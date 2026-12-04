@@ -1,5 +1,11 @@
 # @press/cli
 
+## 0.5.4
+
+### Patch Changes
+
+- Server: upgrade the web framework to One 2.24.0 with React 19.3.1, React Native 0.88.1, Tamagui 3.3.3 and Vite 8.4.0, which is outside the GHSA-p4f5-76q4-ffq7 ranges. The CLI itself is unchanged.
+
 ## 0.5.3
 
 ### Patch Changes
